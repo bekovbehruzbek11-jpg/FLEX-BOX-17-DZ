@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e5e5;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Главный блок */
+
+.email {
+    width: 480px;
+    margin: 20px auto;
+    background: #111214;
+    color: white;
+}
+
+
+/* Верхняя часть */
+
+header {
+    height: 55px;
+    background: #303030;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Логотип Apple */
+
+.apple-logo {
+    width: 24px;
+    height: 28px;
+
+    object-fit: contain;
+
+    /* Делаем чёрный логотип белым */
+    filter: invert(1);
+}
+
+
+/* Основная часть */
+
+main {
+    text-align: center;
+
+    padding: 45px 40px 35px;
+}
+
+
+/* Заголовок */
+
+h1 {
+    font-size: 32px;
+    line-height: 1.15;
+    font-weight: 700;
+
+    margin-bottom: 35px;
+}
+
+
+/* Кнопка Buy now */
+
+.buy {
+    color: #19a9ff;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* Картинка iMac */
+
+.computer {
+    display: block;
+
+    width: 360px;
+    max-width: 100%;
+
+    margin: 40px auto 0;
+
+    border-radius: 10px;
+}
+
+
+/* Статистика */
+
+.stats {
+    display: flex;
+
+    justify-content: space-between;
+
+    text-align: left;
+
+    margin: 45px 15px 0;
+}
+
+
+.stat {
+    width: 30%;
+}
+
+
+.stat span {
+    font-size: 9px;
+    color: #ddd;
+}
+
+
+.stat strong {
+    display: block;
+
+    font-size: 25px;
+
+    margin: 2px 0 5px;
+}
+
+
+.stat p {
+    font-size: 8px;
+
+    color: #aaa;
+
+    border-bottom: 3px solid #ffb08c;
+
+    padding-bottom: 12px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #303030;
+
+    text-align: center;
+
+    padding: 30px 55px;
+
+    color: #777;
+
+    font-size: 9px;
+
+    line-height: 1.7;
+}
+
+
+/* Социальные иконки */
+
+.social {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    color: white;
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+footer p {
+    margin-bottom: 8px;
+}
+
+
+footer a {
+    color: #00aaff;
+
+    text-decoration: none;
+}
+
+
+/* Адаптация для телефона */
+
+@media (max-width: 500px) {
+
+    .email {
+        width: 100%;
+        margin: 0;
+    }
+
+    main {
+        padding: 40px 25px 30px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .computer {
+        width: 100%;
+    }
+
+    .stats {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    footer {
+        padding: 30px 25px;
+    }
